@@ -1,4 +1,4 @@
-# WebDev Projects Hub
+# React WebDev
 
 Welcome to my personal web development playground!  
 This monorepo contains 3 different projects, each built to explore React, practice fullstack app development, or maybe I just wanted to build somethings.
