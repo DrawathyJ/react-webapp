@@ -1,7 +1,7 @@
-# 🌐 WebDev Projects Hub
+# WebDev Projects Hub
 
 Welcome to my personal web development playground!  
-This monorepo contains 4 different projects, each built to explore React, practice fullstack app development, or maybe I just wanted to build somethings.
+This monorepo contains 3 different projects, each built to explore React, practice fullstack app development, or maybe I just wanted to build somethings.
 
 > Click on any project below to explore its features, see the live demo, or run it locally.
 
@@ -13,16 +13,6 @@ This monorepo contains 4 different projects, each built to explore React, practi
 A React-based calendar app to keep track of days and tasks. You can customize how many days you jump ahead, and there's a tab switcher for viewing a to-do list.
 
 > Located in: `calendar-app/`
-
----
-
-## [Ellora - Blog Platform](https://ellora-k4md.onrender.com/)
-![Ellora](https://github.com/user-attachments/assets/466e7b8b-c121-4320-a45d-2b2b32244982)
-
-A fullstack blog app powered by Node.js, MongoDB, and EJS.  
-It's currently in Alpha with basic features like posting, editing, and deleting content.
-
-> Located in: `ellora/`
 
 ---
 
@@ -50,7 +40,6 @@ A helpful travel checklist app built in React. Add, remove, and check off items 
 | App | Tech Stack |
 |-----|------------|
 | **Calendar App** | React, Vercel |
-| **Ellora** | Node.js, Express, MongoDB Atlas, EJS, Bulma, Render |
 | **The Colosseum** | React, OMDB API, Vercel |
 | **Travelo** | React, Vercel |
 
